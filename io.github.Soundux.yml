@@ -71,9 +71,9 @@ modules:
       - type: archive
         dest: lib/cpp-httplib
         archive-type: tar-gzip
-        url: https://api.github.com/repos/yhirose/cpp-httplib/tarball/v0.64.0
+        url: https://api.github.com/repos/yhirose/cpp-httplib/tarball/v0.70.0
         sha512: 
-          aa58918c43168c36682ae08939bdc1bbddf303c82b8a29456b3ac600ebedb85b3eee5d35dba5c2d59e47868d3206d8701b55ba5867b87fed6788885932c72065
+          d34dd499f2923bfff1cbf43c035cf995d07122b0f1365d995e8cc95627c9d2f2b86dea77cdbf96817892ddea0f51e8deab408ca07dc614d699294db2b88e4c13
         x-checker-data:
           type: json
           url: https://api.github.com/repos/yhirose/cpp-httplib/releases/latest
@@ -87,9 +87,9 @@ modules:
       - PYTHON=/usr/bin/python
     sources:
       - type: archive
-        url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.tar.gz
+        url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.tar.gz
         sha512: 
-          10b2d3c272396aaae9a7a56b6b084133db536be7c00efb4d1cc0dbf84d845dbcb2592a2f274929c90face898a59b2708ed6bbec195b71b989496a25f1860c339
+          ba8d55c7d29bc74c077d6a28c74184814719a9526751001772e6a6d576999ef5b66ec1a4c2fffc7dd3a5bf3f5ae52c6eba339df856e83d57b5728b16a9da6197
         x-checker-data:
           type: json
           url: https://api.github.com/repos/yt-dlp/yt-dlp/releases/latest
